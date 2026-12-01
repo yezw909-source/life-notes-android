@@ -6,7 +6,7 @@
 
 适用于 Android 和 Windows 的本地优先生活档案。可以写记录、整理文件并加密保存在本机。Android 也支持由用户控制资料授权的外部 AI 服务。
 
-**当前候选为 Android 1.7.0 build 15 与 Windows 1.7.1 x64。** Android 1.7 更新了界面与阅读体验。Windows 1.7.1 新增可自选的加密档案储存路径，已在 Windows 11 实测跨盘迁移与重启。两个版本均在候选验收阶段。[1.7 更新说明](updates/v1.7.md) · [Android 1.0.0 正式下载](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0)
+**当前候选为 Android 1.7.0 build 15 与 Windows 1.7.1 x64。** Android 1.7 更新了界面与阅读体验。Windows 1.7.1 新增可自选的加密档案储存路径，已在 Windows 11 实测跨盘迁移与重启。[下载两端 1.7 候选版](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.7-preview) · [1.7 更新说明](updates/v1.7.md) · [Android 1.0.0 正式下载](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0)
 
 本产品由个人独立开发。本仓库用于产品展示、使用说明与版本分发，**不提供应用源码，也不代表产品已开源**；源码与内部开发历史另行私有保存。
 

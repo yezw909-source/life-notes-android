@@ -1,12 +1,20 @@
 # 安装与版本渠道
 
-## 当前开发与正式分发状态
+## 1.7 候选下载
 
-当前候选版本为 **Android 1.7.0 build 15** 与 **Windows 1.7.1 x64**。Android 已完成隔离模拟器验收，ARM64 手机覆盖安装仍待核对。Windows 候选使用自包含 ZIP，完整解压后运行 `LifeNotes.exe`。两个候选的公开下载暂未开放。见 [1.7 更新说明](updates/v1.7.md)。
+当前候选版本为 **Android 1.7.0 build 15** 与 **Windows 1.7.1 x64**。Android 已完成隔离模拟器验收，ARM64 手机覆盖安装仍待核对。Windows 候选使用自包含 ZIP，完整解压后运行 `LifeNotes.exe`。见 [1.7 更新说明](updates/v1.7.md)。
+
+| 平台 | 候选下载 |
+| --- | --- |
+| Android ARM64 | [Android 1.7.0 build 15 ARM64 APK](https://github.com/yezw909-source/life-notes-android/releases/download/v1.7-preview/LifeNotes-1.7.0-build15-arm64.apk) |
+| Android x86_64 | [Android 1.7.0 build 15 x86_64 APK](https://github.com/yezw909-source/life-notes-android/releases/download/v1.7-preview/LifeNotes-1.7.0-build15-x86_64.apk) |
+| Windows 11 x64 | [Windows 1.7.1 完整 ZIP](https://github.com/yezw909-source/life-notes-android/releases/download/v1.7-preview/LifeNotes-Windows-1.7.1-win-x64.zip) |
+
+[候选发布页](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.7-preview) · [SHA-256 校验文件](https://github.com/yezw909-source/life-notes-android/releases/download/v1.7-preview/SHA256SUMS-1.7-preview.txt)
 
 ## 现有历史 V1.0 下载
 
-Android 1.0.0 正式分发。请只从 [官方 v1.0.0 Release](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0) 下载，不要从未核实的镜像下载。
+Android 1.0.0 正式分发仍可从 [官方 v1.0.0 Release](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0) 下载。
 
 [下载 ARM64 APK](https://github.com/yezw909-source/life-notes-android/releases/download/v1.0.0/LifeNotes-1.0.0-arm64.apk) · [下载 SHA-256 校验文件](https://github.com/yezw909-source/life-notes-android/releases/download/v1.0.0/SHA256SUMS.txt)
 

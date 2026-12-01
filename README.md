@@ -4,13 +4,13 @@
 
 **你的私人数字生活档案**
 
-Android 本地优先的个人数字生活档案应用：记录生活、整理文件、加密保存，并由你决定外部 AI 可以接触哪些内容。
+适用于 Android 和 Windows 的本地优先生活档案。可以写记录、整理文件并加密保存在本机。Android 也支持由用户控制资料授权的外部 AI 服务。
 
-**当前开发版本 V1.4（1.4.0 / code 7），统一候选已完成工程验证，真实 ARM64 手机 UAT 待完成。V1.4 尚未正式发布。** 现有 [v1.0.0 正式 Release](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0) 保留供历史版本下载，不能将其视为 V1.4 安装包。
+**当前候选为 Android 1.7.0 build 15 与 Windows 1.7.1 x64。** Android 1.7 更新了界面与阅读体验。Windows 1.7.1 新增可自选的加密档案储存路径，已在 Windows 11 实测跨盘迁移与重启。两个版本均在候选验收阶段。[1.7 更新说明](updates/v1.7.md) · [Android 1.0.0 正式下载](https://github.com/yezw909-source/life-notes-android/releases/tag/v1.0.0)
 
 本产品由个人独立开发。本仓库用于产品展示、使用说明与版本分发，**不提供应用源码，也不代表产品已开源**；源码与内部开发历史另行私有保存。
 
-## 实际完成的能力
+## Android 1.4 历史功能快照
 
 | 领域 | 已实现 | 主要边界 |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Android 本地优先的个人数字生活档案应用：记录生活、整理文
 | AI | 自配服务商、单模型/并行咨询/有限圆桌、本地会话与跨模型连续性、授权目录发现及有界文档读取/引用 | 外部联网模型；无默认全库上传、OCR 或图片/音视频内容理解，也不自动改写档案 |
 | 随心一卦 | 现有输入起卦、卦象/动爻/变卦与记录 | 用于个人记录与思考，不作专业决策保证 |
 
-## 产品画面
+## Android 1.4 历史截图
 
 以下是 V1.4 隔离模拟器中的原始 Debug 截图，内容为合成演示资料，不是 ARM64 Release 真机证据。红色合成数据提示仅存在于调试验收环境；未裁剪或美化。期限弹窗为组件专项场景。见 [截图来源](screenshots/README.md)。
 
@@ -35,7 +35,7 @@ Android 本地优先的个人数字生活档案应用：记录生活、整理文
 | --- | --- | --- |
 | <img src="screenshots/v1.4-home.png" width="240" alt="V1.4 首页附件网格" /> | <img src="screenshots/v1.4-files.png" width="240" alt="V1.4 文件中心" /> | <img src="screenshots/v1.4-selection.png" width="240" alt="V1.4 文件多选" /> |
 
-## 技术架构与隐私
+## Android 技术架构与隐私
 
 Kotlin / Jetpack Compose / Material3，MVVM 与单向状态流、Coroutines/Flow；Room + SQLCipher 本地数据库，Android Keystore 保护密钥与凭据，持久附件使用 Vault 加密。V1 读取保留完整认证，V2 保留现有分块认证随机访问。Media3 处理本地播放，Android PdfRenderer 与有界裁片处理 PDF；系统 SAF 和只读 DocumentsProvider 处理用户主动文件互通。
 
